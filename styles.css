@@ -283,3 +283,12 @@ footer {
     font-size: 26px;
   }
 }
+
+/* Publications page */
+#publications {
+  padding-top: 10px;
+}
+
+#publications h2 {
+  margin-bottom: 25px;
+}
